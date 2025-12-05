@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Anjan Kumar - Full Stack Developer Portfolio">
+<meta name="keywords" content="Full Stack Developer, React, Node.js, MongoDB">
+<meta property="og:title" content="Anjan Kumar - Full Stack Developer">
+  <title>Anjan Kumar - Portfolio</title>
+  <link rel="stylesheet" href="styles/style.css" />
+</head>
+
+<body>
+
+  <!-- ---------- NAVBAR ---------- -->
+<header class="navbar">
+  <div class="nav-container">
+    <h1 class="logo">Anjan Kumar</h1>
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Hamburger for mobile -->
+    <div class="hamburger" onclick="toggleMenu()">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+  </div>
+</header>
+
+  <!-- ---------- HERO SECTION ---------- -->
+<section id="hero" class="hero-section">
+    <div class="container">
+        <div class="hero-content">
+            <p class="greeting">Hi, I'm</p>
+            <h1 class="name">Anjan Kumar <span class="wave">👋</span></h1>
+            <h2 class="title">Full Stack Developer | CSE Student | AI & System Design Enthusiast</h2>
+            <p class="description">
+                I build scalable web applications, interactive UIs, and end-to-end systems using 
+                React, Node.js, Express, MongoDB, SQL, and Python.
+            </p>
+            <div class="cta-buttons">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="styles/resume.pdf" download class="btn btn-secondary">Download Resume</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+        </div>
+    </div>
+</section>
+  <!-- ---------- ABOUT SECTION ---------- -->
+  <section id="about" class="about-section">
+    <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>
+                    I'm <strong>Anjan Kumar</strong>, a 6th-semester Computer Science Engineering student 
+                    at Chaibasa Engineering College. I specialize in Full Stack Development and love 
+                    creating scalable, user-friendly applications.
+                </p>
+                
+                <div class="focus-areas">
+                    <h3>My main focus areas:</h3>
+                    <ul>
+                        <li>Frontend Development (React.js, Next.js, Tailwind)</li>
+                        <li>Backend APIs (Node.js, Express, REST APIs)</li>
+                        <li>Databases (MongoDB, MySQL)</li>
+                        <li>Cloud & Deployment (Vercel, Render, Netlify)</li>
+                        <li>AI + System Design fundamentals</li>
+                    </ul>
+                </div>
+                
+                <p>
+                    I've built several real-world projects and am currently preparing for GATE 2026 
+                    while applying for internships.
+                </p>
+            </div>
+            <div class="about-image">
+                <img src="styles/images/profile.jpg" alt="Anjan Kumar">
+            </div>
+        </div>
+    </div>
+</section>
+
+  <!-- ---------- SKILLS SECTION ---------- -->
+<section id="skills" class="skills-section">
+  <div class="container">
+    <h2 class="section-title">Technical Skills</h2>
+
+    <div class="skills-grid">
+
+      <!-- Frontend -->
+      <div class="skill-card">
+        <h3><i class="fa-solid fa-code"></i> Frontend</h3>
+        <div class="skill-items">
+          <span class="skill-tag">HTML</span>
+          <span class="skill-tag">CSS</span>
+          <span class="skill-tag">JavaScript (ES6+)</span>
+          <span class="skill-tag">React.js</span>
+          <span class="skill-tag">Next.js</span>
+          <span class="skill-tag">Tailwind CSS</span>
+          <span class="skill-tag">Redux Toolkit</span>
+        </div>
+      </div>
+
+      <!-- Backend -->
+      <div class="skill-card">
+        <h3><i class="fa-solid fa-server"></i> Backend</h3>
+        <div class="skill-items">
+          <span class="skill-tag">Node.js</span>
+          <span class="skill-tag">Express.js</span>
+          <span class="skill-tag">REST API</span>
+          <span class="skill-tag">JWT Auth</span>
+          <span class="skill-tag">Socket.io</span>
+        </div>
+      </div>
+
+      <!-- Database -->
+      <div class="skill-card">
+        <h3><i class="fa-solid fa-database"></i> Database</h3>
+        <div class="skill-items">
+          <span class="skill-tag">MongoDB</span>
+          <span class="skill-tag">Mongoose</span>
+          <span class="skill-tag">MySQL</span>
+        </div>
+      </div>
+
+      <!-- Tools -->
+      <div class="skill-card">
+        <h3><i class="fa-solid fa-toolbox"></i> Tools</h3>
+        <div class="skill-items">
+          <span class="skill-tag">Git & GitHub</span>
+          <span class="skill-tag">VS Code</span>
+          <span class="skill-tag">Postman</span>
+          <span class="skill-tag">Figma</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+            
+            <!-- Backend -->
+            <div class="skill-category">
+                <h3>Backend</h3>
+                <div class="skill-items">
+                    <span class="skill-tag">Node.js</span>
+                    <span class="skill-tag">Express.js</span>
+                    <span class="skill-tag">REST APIs</span>
+                    <span class="skill-tag">Authentication (JWT, OAuth)</span>
+                </div>
+            </div>
+            
+            <!-- Database -->
+            <div class="skill-category">
+                <h3>Database</h3>
+                <div class="skill-items">
+                    <span class="skill-tag">MongoDB</span>
+                    <span class="skill-tag">MySQL</span>
+                    <span class="skill-tag">Firebase</span>
+                </div>
+            </div>
+            
+            <!-- Tools -->
+            <div class="skill-category">
+                <h3>DevOps & Tools</h3>
+                <div class="skill-items">
+                    <span class="skill-tag">Git & GitHub</span>
+                    <span class="skill-tag">Docker</span>
+                    <span class="skill-tag">Postman</span>
+                    <span class="skill-tag">VS Code</span>
+                    <span class="skill-tag">CI/CD</span>
+                </div>
+            </div>
+            
+            <!-- Programming -->
+            <div class="skill-category">
+                <h3>Programming</h3>
+                <div class="skill-items">
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">C</span>
+                    <span class="skill-tag">Java (Basic)</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+  <!-- ---------- PROJECTS SECTION ---------- -->
+  <section id="projects" class="projects-section">
+    <div class="container">
+        <h2 class="section-title">Featured Projects</h2>
+        
+        <!-- Project 1 -->
+        <div class="project-card">
+            <div class="project-header">
+                <h3>📌 Smart Irrigation System (IoT + ML + Full Stack)</h3>
+                <span class="project-badge">Full Stack</span>
+            </div>
+            <p class="project-description">
+                A web dashboard + backend system to monitor soil data and control irrigation automatically.
+            </p>
+            
+            <div class="tech-stack">
+                <span>React</span>
+                <span>Node.js</span>
+                <span>Express</span>
+                <span>MongoDB</span>
+                <span>MQTT</span>
+                <span>Python ML</span>
+            </div>
+            
+            <div class="project-features">
+                <h4>Features:</h4>
+                <ul>
+                    <li>Live sensor data monitoring</li>
+                    <li>Water scheduling using ML predictions</li>
+                    <li>Fully responsive dashboard</li>
+                </ul>
+            </div>
+            
+            <div class="project-contribution">
+                <h4>My Contribution:</h4>
+                <ul>
+                    <li>Designed REST APIs</li>
+                    <li>Built entire frontend interface in React</li>
+                    <li>Integrated ML prediction model</li>
+                </ul>
+            </div>
+            
+            <div class="project-links">
+                <a href="#" class="project-link">🔗 Live Demo</a>
+                <a href="#" class="project-link">🔗 GitHub Repo</a>
+            </div>
+        </div>
+        
+        <!-- Project 2 -->
+        <div class="project-card">
+            <div class="project-header">
+                <h3>📌 Expense Tracker Web App</h3>
+                <span class="project-badge">Full Stack</span>
+            </div>
+            <p class="project-description">
+                Full stack app to track income/expenses with analytics charts.
+            </p>
+            
+            <div class="tech-stack">
+                <span>React.js</span>
+                <span>Node.js</span>
+                <span>Express</span>
+                <span>MongoDB</span>
+                <span>Chart.js</span>
+            </div>
+            
+            <div class="project-features">
+                <h4>Features:</h4>
+                <ul>
+                    <li>Add / Edit / Delete transactions</li>
+                    <li>Monthly analytics dashboard</li>
+                    <li>JWT authentication system</li>
+                </ul>
+            </div>
+            
+            <div class="project-links">
+                <a href="#" class="project-link">🔗 Live Demo</a>
+                <a href="#" class="project-link">🔗 GitHub Repo</a>
+            </div>
+        </div>
+        
+        <!-- Add more projects similarly -->
+    </div>
+</section>
+<!-- --------------Experience Section--------------------------------- -->
+ <section id="experience" class="experience-section">
+    <div class="container">
+        <h2 class="section-title">Experience</h2>
+        
+        <div class="experience-card">
+            <h3>Web Developer Intern — VasuROCcodes</h3>
+            <p class="experience-duration">1-month Online Internship</p>
+            <ul class="experience-details">
+                <li>Built responsive UI components</li>
+                <li>Worked with JavaScript, HTML, CSS</li>
+                <li>Learned project workflow under HR Varsha Singh</li>
+            </ul>
+        </div>
+    </div>
+</section>
+<!-- ------------------------------Education Section----------------------------------------- -->
+ <section id="education" class="education-section">
+    <div class="container">
+        <h2 class="section-title">Education</h2>
+        
+        <div class="education-card">
+            <h3>B.Tech in Computer Science & Engineering</h3>
+            <p class="institution">Chaibasa Engineering College (2022–2026)</p>
+            <p class="status">Current Semester: 6th</p>
+        </div>
+    </div>
+</section>
+  <!-- ---------- CONTACT SECTION ---------- -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        
+        <div class="contact-info">
+            <div class="contact-item">
+                <span class="contact-icon">📧</span>
+                <a href="mailto:anjan850861@gmail.com">anjan850861@gmail.com</a>
+            </div>
+            
+            <div class="contact-item">
+                <span class="contact-icon">🐙</span>
+                <a href="https://github.com/your-username" target="_blank">github.com/your-username</a>
+            </div>
+            
+            <div class="contact-item">
+                <span class="contact-icon">🔗</span>
+                <a href="https://linkedin.com/in/your-profile" target="_blank">linkedin.com/in/your-profile</a>
+            </div>
+            
+            <div class="contact-item">
+                <span class="contact-icon">📄</span>
+                <a href="assets/resume.pdf" download>Download Resume</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+  <!-- ---------- FOOTER ---------- -->
+  <footer class="footer">
+    <div class="container">
+        <p>© 2025 Anjan Kumar • Full Stack Developer</p>
+        <p>Built with ❤️ and modern web technologies</p>
+    </div>
+</footer>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>
